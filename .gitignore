@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+take*/
+*.mp4
+*.blend*
+.env*

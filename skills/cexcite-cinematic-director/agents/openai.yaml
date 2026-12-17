@@ -1,0 +1,4 @@
+interface:
+  display_name: "探激電影級三維製作導演"
+  short_description: "從白模預演、跨尺度運鏡到混合渲染與成片技術驗收"
+  default_prompt: "使用 $cexcite-cinematic-director 為我的三維短片規劃攝影、製作預演並驗證交付成果。"
